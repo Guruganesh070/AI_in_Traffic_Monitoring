@@ -1,0 +1,14 @@
+numpy
+pandas
+scikit-fuzzy
+scikit-learn
+tensorflow
+keras
+opencv-python
+ultralytics
+matplotlib
+seaborn
+filterpy
+scipy
+scikit-image
+lap
